@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BBA Admission Pathways for Cricket &amp; Sports-Quota Applicants — Gujarat, 2026–27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#25422f;
+    --forest-dark:#182b1e;
+    --paper:#f7f3e8;
+    --paper-deep:#efe8d5;
+    --ink:#1c211b;
+    --ink-soft:#4a5245;
+    --burgundy:#8a2f3a;
+    --burgundy-deep:#6c2530;
+    --brass:#bb9330;
+    --brass-light:#d8b653;
+    --line: rgba(28,33,27,0.14);
+    --line-light: rgba(247,243,232,0.2);
+    --shadow: 0 16px 36px rgba(24,43,30,0.16);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Source Serif 4', serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001s !important; transition-duration:0.001s !important;}
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    color:var(--forest-dark);
+    letter-spacing:-0.01em;
+  }
+  .mono{ font-family:'IBM Plex Mono', monospace; }
+  a{color:inherit;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 28px;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    background:var(--forest-dark);
+    color:var(--paper-deep);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.04em;
+    padding:10px 0;
+    border-bottom:1px solid var(--line-light);
+    position:sticky; top:0; z-index:50;
+  }
+  .topbar .wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;}
+  .topbar .tag{color:var(--brass-light);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:linear-gradient(175deg, var(--forest) 0%, var(--forest-dark) 100%);
+    color:#f4f1e6;
+    padding:84px 0 68px;
+  }
+  .hero-inner{display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center;}
+  @media (max-width:860px){ .hero-inner{grid-template-columns:1fr; gap:40px;} }
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--brass-light);
+    display:flex; align-items:center; gap:10px; margin-bottom:20px;
+  }
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--brass-light); display:inline-block;}
+
+  .hero h1{
+    font-size:clamp(34px, 4.6vw, 52px);
+    line-height:1.12;
+    color:#f7f4ea;
+    font-weight:600;
+  }
+  .hero p.lede{
+    font-family:'Source Serif 4', serif;
+    font-size:17.5px;
+    color:#d3dccb;
+    max-width:52ch;
+    margin-top:20px;
+  }
+  .hero .ctas{display:flex; gap:14px; margin-top:30px; flex-wrap:wrap;}
+  .btn{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px; letter-spacing:0.04em;
+    padding:13px 22px;
+    border-radius:2px;
+    border:1px solid var(--brass-light);
+    background:transparent;
+    color:var(--brass-light);
+    cursor:pointer;
+    transition:all .2s ease;
+    text-decoration:none;
+    display:inline-block;
+  }
+  .btn:hover{background:var(--brass-light); color:var(--forest-dark);}
+  .btn.solid{background:var(--brass-light); color:var(--forest-dark);}
+  .btn.solid:hover{background:var(--brass); border-color:var(--brass);}
+
+  /* hero chart */
+  .hero-chart{
+    background:rgba(247,243,232,0.05);
+    border:1px solid var(--line-light);
+    border-radius:6px;
+    padding:26px 24px;
+  }
+  .hero-chart h3{ color:#f4f1e6; font-size:16px; font-weight:600; margin-bottom:4px; }
+  .hero-chart .sub{ font-family:'IBM Plex Mono',monospace; font-size:11px; color:#a9b79c; margin-bottom:18px; }
+  .donut-row{ display:flex; align-items:center; gap:22px; }
+  .donut{ width:132px; height:132px; border-radius:50%; flex-shrink:0; position:relative; }
+  .donut::after{
+    content:""; position:absolute; inset:20px; border-radius:50%; background:var(--forest-dark);
+  }
+  .donut-legend{ font-family:'IBM Plex Mono',monospace; font-size:12.5px; display:flex; flex-direction:column; gap:9px; }
+  .donut-legend .li{ display:flex; align-items:center; gap:9px; color:#e7e4d6; }
+  .donut-legend .dot{ width:10px; height:10px; border-radius:2px; flex-shrink:0; }
+  .donut-legend .count{ color:#f4f1e6; font-weight:600; margin-left:auto; padding-left:12px; }
+
+  /* ---------- stat strip ---------- */
+  .stat-strip{
+    background:var(--paper-deep);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .stat-strip .wrap{ display:grid; grid-template-columns:repeat(4, 1fr); gap:0; }
+  @media (max-width:760px){ .stat-strip .wrap{grid-template-columns:repeat(2,1fr);} }
+  .stat{ padding:26px 20px; text-align:center; border-left:1px solid var(--line); }
+  .stat:first-child{border-left:none;}
+  .stat .num{ font-family:'Fraunces',serif; font-weight:700; font-size:36px; color:var(--burgundy-deep); line-height:1;}
+  .stat .lbl{ font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.05em; text-transform:uppercase; color:var(--ink-soft); margin-top:8px;}
+
+  /* ---------- sections ---------- */
+  section{ padding:80px 0; }
+  .section-head{ max-width:660px; margin-bottom:40px; }
+  .kicker{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--burgundy-deep); display:flex; align-items:center; gap:10px; margin-bottom:12px;
+  }
+  .kicker::before{content:""; width:22px; height:1px; background:var(--burgundy-deep);}
+  .section-head h2{ font-size:clamp(26px,3.2vw,36px); }
+  .section-head p{ color:var(--ink-soft); margin-top:12px; font-size:16px; }
+
+  .reveal{ opacity:0; transform:translateY(22px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+
+  /* ---------- bar chart ---------- */
+  .barchart{ background:var(--paper); border:1px solid var(--line); border-radius:5px; padding:30px 32px 22px; }
+  .bar-axis{
+    display:grid; grid-template-columns:220px 1fr; gap:16px; margin-bottom:6px; padding-left:0;
+  }
+  .bar-axis .spacer{}
+  .bar-axis .scale{ display:grid; grid-template-columns:repeat(3,1fr); font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.04em; }
+  .bar-axis .scale span:nth-child(1){text-align:left;}
+  .bar-axis .scale span:nth-child(2){text-align:center;}
+  .bar-axis .scale span:nth-child(3){text-align:right;}
+  .bar-row{ display:grid; grid-template-columns:220px 1fr; gap:16px; align-items:center; padding:11px 0; border-bottom:1px solid var(--line); }
+  .bar-row:last-child{ border-bottom:none; }
+  .bar-row .label{ font-size:14px; color:var(--ink); }
+  .bar-track{ position:relative; height:20px; background:var(--paper-deep); border-radius:2px; overflow:visible; }
+  .bar-track .grid-line{ position:absolute; top:-4px; bottom:-4px; width:1px; background:var(--line); }
+  .bar-fill{ height:100%; border-radius:2px; transition:width 1s cubic-bezier(.2,.7,.2,1); width:0; }
+  @media (max-width:700px){
+    .bar-axis, .bar-row{ grid-template-columns:1fr; gap:6px; }
+    .bar-axis .spacer{ display:none; }
+  }
+
+  /* ---------- comparison table ---------- */
+  .comparison-table{ border:1px solid var(--line); border-radius:5px; overflow:hidden; background:var(--paper); }
+  .ct-row{
+    display:grid; grid-template-columns:50px 1.3fr 1.6fr 1.3fr; gap:14px; align-items:center;
+    padding:15px 18px; border-bottom:1px solid var(--line);
+  }
+  .ct-row:last-child{ border-bottom:none; }
+  .ct-row.head{
+    background:var(--forest-dark); color:var(--paper-deep);
+    font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase;
+    padding:12px 18px;
+  }
+  .ct-row .pos{ font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--ink-soft); }
+  .ct-row.head .pos{ color:var(--brass-light); }
+  .ct-row .name{ font-family:'Fraunces',serif; font-weight:600; font-size:16.5px; color:var(--forest-dark); line-height:1.2; }
+  .ct-row .desc{ font-size:13.5px; color:var(--ink-soft); }
+  @media (max-width:700px){
+    .ct-row{ grid-template-columns:32px 1fr; }
+    .ct-row .desc, .ct-row .quota{ grid-column:2 / 3; }
+    .ct-row.head{ display:none; }
+  }
+
+  /* shortlist cards */
+  .shortlist-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+  @media (max-width:900px){ .shortlist-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .shortlist-grid{grid-template-columns:1fr;} }
+  .short-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:4px; padding:22px 20px;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .short-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); }
+  .short-card .obj{ font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.04em; text-transform:uppercase; color:var(--ink-soft); }
+  .short-card .pick{ font-family:'Fraunces',serif; font-weight:600; font-size:20px; color:var(--forest-dark); margin-top:8px; line-height:1.2;}
+
+  /* filter bar */
+  .filter-bar{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:28px; }
+  .chip{
+    font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.03em; text-transform:uppercase;
+    padding:9px 16px; border-radius:100px; border:1px solid var(--line);
+    background:transparent; cursor:pointer; color:var(--ink-soft);
+    transition:all .2s ease;
+  }
+  .chip.active{ background:var(--forest-dark); border-color:var(--forest-dark); color:var(--paper-deep); }
+
+  /* directory cards */
+  .directory{ display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+  @media (max-width:800px){ .directory{grid-template-columns:1fr;} }
+  .dcard{
+    background:var(--paper); border:1px solid var(--line); border-radius:4px; overflow:hidden;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .dcard:hover{ transform:translateY(-3px); box-shadow:var(--shadow); }
+  .dcard-head{
+    display:flex; justify-content:space-between; align-items:flex-start; gap:14px;
+    padding:18px 20px; background:var(--forest-dark); color:var(--paper-deep);
+  }
+  .dcard-head h3{ color:#f4f1e6; font-size:18.5px; line-height:1.2; font-weight:600; }
+  .badge{
+    font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:0.05em; text-transform:uppercase;
+    padding:5px 10px; border-radius:2px; white-space:nowrap; flex-shrink:0;
+  }
+  .badge.confirmed{ background:var(--brass-light); color:var(--forest-dark); }
+  .badge.review{ background:var(--burgundy); color:#f7ece7; }
+  .badge.enquire{ background:rgba(247,243,232,0.14); color:var(--paper-deep); border:1px solid var(--line-light); }
+  .dcard-body{ padding:18px 20px 20px; }
+  .dc-row{ display:flex; gap:10px; padding:9px 0; border-bottom:1px dashed var(--line); font-size:14.5px; }
+  .dc-row:last-child{ border-bottom:none; }
+  .dc-row .k{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:0.04em; text-transform:uppercase; color:var(--ink-soft); width:110px; flex-shrink:0; padding-top:2px;}
+  .dc-row .v{ color:var(--ink); }
+  .dc-note{ margin-top:12px; padding-top:12px; border-top:1px solid var(--line); font-size:13.5px; color:var(--burgundy-deep); }
+
+  /* profile tabs */
+  .tabs{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:0; }
+  .tab-btn{
+    font-family:'Fraunces',serif; font-weight:600; font-size:15px;
+    padding:11px 20px; background:var(--paper-deep); border:1px solid var(--line); border-radius:3px 3px 0 0;
+    cursor:pointer; color:var(--ink-soft);
+  }
+  .tab-btn.active{ background:var(--forest-dark); color:var(--paper-deep); border-color:var(--forest-dark); }
+  .tab-panel{ display:none; background:var(--paper); border:1px solid var(--line); border-radius:0 4px 4px 4px; padding:30px; }
+  .tab-panel.active{ display:block; }
+  .tab-panel h4{ font-family:'Fraunces',serif; font-weight:600; font-size:17px; color:var(--forest-dark); margin:20px 0 8px; }
+  .tab-panel h4:first-child{ margin-top:0; }
+  .tab-panel ul{ padding-left:20px; }
+  .tab-panel li{ margin-bottom:6px; font-size:15px; }
+  .caution-box{
+    margin-top:18px; padding:14px 16px; background:rgba(138,47,58,0.06); border-left:3px solid var(--burgundy);
+    font-size:14px; color:var(--ink-soft);
+  }
+  .ask-box{ margin-top:18px; padding:16px 18px; background:var(--paper-deep); border-radius:3px; }
+  .ask-box .k{ font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--burgundy-deep); margin-bottom:8px; display:block;}
+
+  /* eligibility */
+  .eligibility{ display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  @media (max-width:760px){ .eligibility{grid-template-columns:1fr;} }
+  .elig-col{ border-radius:4px; padding:24px 22px; }
+  .elig-col.ok{ background:rgba(187,147,48,0.10); border:1px solid rgba(187,147,48,0.4); }
+  .elig-col.risk{ background:rgba(138,47,58,0.06); border:1px solid rgba(138,47,58,0.3); }
+  .elig-col h3{ font-size:19px; font-weight:600; }
+  .elig-col .tag{ font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.05em; padding:4px 10px; border-radius:2px; margin-top:8px; display:inline-block;}
+  .elig-col.ok .tag{ background:var(--brass); color:#241c06; }
+  .elig-col.risk .tag{ background:var(--burgundy); color:#f7ece7; }
+  .elig-col ul{ margin-top:16px; padding-left:0; list-style:none; }
+  .elig-col li{ padding:9px 0; border-bottom:1px dashed var(--line); font-size:15px; }
+  .elig-col li:last-child{ border-bottom:none; }
+
+  /* document checklist */
+  .checklist{ columns:2 280px; column-gap:24px; }
+  @media (max-width:640px){ .checklist{columns:1;} }
+  .check-item{
+    break-inside:avoid; display:flex; gap:10px; align-items:flex-start; padding:11px 0; border-bottom:1px solid var(--line);
+    font-size:15px; cursor:pointer; user-select:none;
+  }
+  .check-item .box{ width:16px; height:16px; border:1.5px solid var(--ink-soft); border-radius:2px; flex-shrink:0; margin-top:3px; position:relative; transition:all .15s ease;}
+  .check-item.checked .box{ background:var(--brass); border-color:var(--brass); }
+  .check-item.checked .box::after{ content:"✓"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:11px; color:var(--forest-dark); font-weight:bold;}
+  .check-item.checked span.txt{ color:var(--ink-soft); text-decoration:line-through; text-decoration-color:var(--line); }
+
+  /* letter */
+  .letter-wrap{ display:grid; grid-template-columns:1.3fr 1fr; gap:26px; }
+  @media (max-width:860px){ .letter-wrap{grid-template-columns:1fr;} }
+  .letter{ background:var(--paper); border:1px solid var(--line); border-radius:4px; overflow:hidden; box-shadow:var(--shadow); }
+  .letter-head{ background:var(--forest-dark); color:var(--paper-deep); padding:14px 20px; font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:0.03em; display:flex; justify-content:space-between; align-items:center;}
+  .letter-head button{
+    font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.03em; text-transform:uppercase;
+    background:var(--brass-light); border:none; color:var(--forest-dark); padding:7px 14px; border-radius:2px; cursor:pointer;
+  }
+  .letter-head button:hover{ background:var(--brass); }
+  textarea#letterBody{
+    width:100%; min-height:430px; border:none; resize:vertical; padding:22px 20px;
+    font-family:'Source Serif 4', serif; font-size:14.5px; line-height:1.7; color:var(--ink); background:transparent;
+  }
+  textarea#letterBody:focus{ outline:2px solid var(--brass-light); outline-offset:-2px; }
+  .contacts-box{ background:var(--paper-deep); border-radius:4px; padding:24px; }
+  .contacts-box h3{ font-size:18px; font-weight:600; margin-bottom:14px; }
+  .contacts-box .c-row{ font-size:14.5px; padding:9px 0; border-bottom:1px solid var(--line); }
+  .contacts-box .c-row .lbl{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; text-transform:uppercase; letter-spacing:0.04em; color:var(--ink-soft); display:block;}
+  .send-tip{ margin-top:16px; font-size:13px; color:var(--ink-soft); }
+
+  /* links */
+  .link-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  @media (max-width:760px){ .link-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:520px){ .link-grid{grid-template-columns:1fr;} }
+  .link-card{
+    display:block; padding:14px 16px; background:var(--paper); border:1px solid var(--line); border-radius:3px;
+    font-family:'IBM Plex Mono',monospace; font-size:13px; text-decoration:none; color:var(--ink);
+    transition:all .2s ease;
+  }
+  .link-card:hover{ border-color:var(--burgundy); color:var(--burgundy-deep); transform:translateY(-2px); }
+  .link-card small{ display:block; color:var(--ink-soft); font-size:11px; margin-top:4px; }
+
+  footer{
+    background:var(--forest-dark); color:var(--paper-deep); padding:38px 0 28px;
+    font-family:'IBM Plex Mono',monospace; font-size:12px;
+  }
+  footer .wrap{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; opacity:0.75; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="tag">●</span> RESEARCH BRIEF — GUJARAT UNDERGRADUATE ADMISSIONS, 2026–27</span>
+    <span>BBA &nbsp;/&nbsp; CRICKET &nbsp;/&nbsp; SPORTS QUOTA</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Admissions Research — 2026–27 Academic Year</div>
+      <h1>BBA admission pathways for cricket and sports-quota applicants in Gujarat</h1>
+      <p class="lede">A comparison of thirteen Gujarat institutions that offer a BBA programme alongside cricket facilities or sports-quota admission, based on each university's own published 2026–27 material — organised by how confirmed each pathway currently is.</p>
+      <div class="ctas">
+        <a href="#comparison" class="btn solid">View the comparison</a>
+        <a href="#letter" class="btn">Get the enquiry letter</a>
+      </div>
+    </div>
+    <div class="hero-chart">
+      <h3>Institutions by confirmation status</h3>
+      <div class="sub">13 institutions reviewed</div>
+      <div class="donut-row">
+        <div class="donut" id="heroDonut"></div>
+        <div class="donut-legend" id="heroLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stat-strip">
+  <div class="wrap">
+    <div class="stat"><div class="num">13</div><div class="lbl">Institutions Reviewed</div></div>
+    <div class="stat"><div class="num">1</div><div class="lbl">Fully Confirmed Pathway</div></div>
+    <div class="stat"><div class="num">2%</div><div class="lbl">GU Supernumerary Sports Seats</div></div>
+    <div class="stat"><div class="num">100%</div><div class="lbl">Top Scholarship Advertised (DSU)</div></div>
+  </div>
+</div>
+
+<section id="chart">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Comparison Chart</div>
+      <h2>How confirmed is each institution's pathway</h2>
+      <p>Each institution is scored on what its own admission material currently documents: whether a BBA sports-quota or sports-benefit route is confirmed, partially confirmed and awaiting reconfirmation, or not yet documented at all.</p>
+    </div>
+    <div class="barchart reveal" id="barChart"></div>
+  </div>
+</section>
+
+<section id="comparison" style="background:var(--paper-deep); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Ranked Summary</div>
+      <h2>Institutions ranked by pathway certainty</h2>
+      <p>The Maharaja Sayajirao University of Baroda (MSU) documents a sports-person benefit but has not yet published an exact 2026–27 BBA cricket-quota seat count, placing it second behind Gujarat University.</p>
+    </div>
+    <div class="comparison-table reveal" id="comparisonTable"></div>
+  </div>
+</section>
+
+<section id="shortlist">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">By Priority</div>
+      <h2>Which option fits what you're looking for</h2>
+      <p>Five different applicant priorities, five different best-fit answers.</p>
+    </div>
+    <div class="shortlist-grid" id="shortlistGrid"></div>
+  </div>
+</section>
+
+<section id="directory" style="background:var(--paper-deep); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Full Directory</div>
+      <h2>Every institution, in detail</h2>
+      <p>Status reflects what's documented in each university's own 2026–27 material. Filter by confirmation level.</p>
+    </div>
+    <div class="filter-bar" id="filterBar"></div>
+    <div class="directory" id="directoryGrid"></div>
+  </div>
+</section>
+
+<section id="profiles">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">In-Depth Profiles</div>
+      <h2>Four institutions worth a closer look</h2>
+      <p>Gujarat University, MSU Baroda, Dr. Subhash University, and Swarnim Gujarat Sports University each follow a different admission process. Here's what each currently documents.</p>
+    </div>
+    <div class="tabs" id="tabButtons"></div>
+    <div id="tabPanels"></div>
+  </div>
+</section>
+
+<section id="eligibility" style="background:var(--forest-dark); color:var(--paper-deep);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker" style="color:var(--brass-light);">Certificate Eligibility</div>
+      <h2 style="color:#f4f1e6;">Which cricket certificates are likely to qualify</h2>
+      <p style="color:#c9d3bd;">Gujarat University's own reporting is specific about what counts as a qualifying credential for Under-16 and Under-19 cricket applicants, and MSU Baroda's admission material sets a similar bar. Don't assume a local certificate will clear review.</p>
+    </div>
+    <div class="eligibility">
+      <div class="elig-col ok">
+        <h3>Likely to qualify <span class="tag">Generally accepted</span></h3>
+        <ul>
+          <li>Certificate issued by the BCCI</li>
+          <li>Certificate from a BCCI-affiliated state association</li>
+          <li>Gujarat Cricket Association (GCA) certification, where applicable</li>
+          <li>A recognised university or officially accepted tournament authority</li>
+          <li>State-level achievement or medal, or higher (required by some institutions, including MSU)</li>
+        </ul>
+      </div>
+      <div class="elig-col risk">
+        <h3>May need extra verification <span class="tag">Confirm first</span></h3>
+        <ul>
+          <li>A private cricket academy certificate on its own</li>
+          <li>An ordinary school-level participation certificate</li>
+          <li>District-level certificates where the institution requires state level or higher</li>
+          <li>Any certificate you haven't cross-checked against the issuing authority</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="documents">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Preparation</div>
+      <h2>Documents to prepare</h2>
+      <p>Mark items off as you gather them. Nothing here is saved between visits — this list resets each time you open the page.</p>
+    </div>
+    <div class="checklist" id="checklistItems"></div>
+  </div>
+</section>
+
+<section id="letter" style="background:var(--paper-deep); border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Enquiry Letter</div>
+      <h2>A single letter you can send to every institution</h2>
+      <p>Edit the details, then copy and paste into an email to each admissions office. The same questions apply whether you're writing to Gujarat University, MSU Baroda, Dr. Subhash University, SGSU, or any other college on your list.</p>
+    </div>
+    <div class="letter-wrap reveal">
+      <div class="letter">
+        <div class="letter-head">
+          <span>ENQUIRY — BBA ADMISSION UNDER SPORTS QUOTA (CRICKET) · 2026–27</span>
+          <button id="copyBtn">Copy letter</button>
+        </div>
+        <textarea id="letterBody" spellcheck="false"></textarea>
+      </div>
+      <div class="contacts-box">
+        <h3>Who to contact first</h3>
+        <div class="c-row"><span class="lbl">GCAS Helpline</span>079-69799680</div>
+        <div class="c-row"><span class="lbl">GCAS Technical Helpline</span>079-22880081</div>
+        <div class="c-row"><span class="lbl">GU Admission Help</span>079-27910032 · 079-27911142 · 079-27911143</div>
+        <div class="send-tip">When you call the Gujarat University helpline, ask specifically for the <strong>GUAC Sports Quota Section</strong> and mention BBA admission and cricket eligibility by name.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="links">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">Additional Contacts</div>
+      <h2>Other institutions worth contacting directly</h2>
+      <p>These institutions offer BBA and visible sports infrastructure, but no confirmed BBA sports-quota route as of this research. Their official sites are the fastest way to ask.</p>
+    </div>
+    <div class="link-grid" id="linkGrid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Compiled from official 2026–27 admission material. Verify every figure directly with the institution before paying any fee.</span>
+    <span>Gujarat BBA / Cricket / Sports Quota Admissions Research</span>
+  </div>
+</footer>
+
+<script>
+/* ---------------- data ---------------- */
+const institutions = [
+  {
+    name:"Gujarat University & affiliated BBA colleges",
+    status:"confirmed",
+    bba:"Yes — BBA listed across multiple affiliated colleges",
+    cricket:"University cricket facilities plus inter-college competitions",
+    quota:"Yes — 2% supernumerary seats for Sports / NSS / NCC / Cultural achievers",
+    note:"The strongest confirmed option in this comparison. Apply through GCAS."
+  },
+  {
+    name:"The Maharaja Sayajirao University of Baroda (MSU), Vadodara",
+    status:"review",
+    bba:"Yes — Faculty of Commerce / BBA programme, 240-seat intake in the older brochure",
+    cricket:"University sports activities with cricket selection/trials — confirm current BBA team and facilities",
+    quota:"A sports-person benefit is documented, but the exact 2026–27 BBA cricket-quota seat count isn't published yet",
+    note:"Earlier MSU material ties the sports benefit to state-level-or-higher achievement — district-level or academy-only certificates may not qualify. Confirm against the current year's BBA notice, not the older brochure."
+  },
+  {
+    name:"Dr. Subhash University, Junagadh",
+    status:"review",
+    bba:"Yes — confirm the exact BBA programme name at enquiry",
+    cricket:"Dedicated cricket ground with practice nets, officially listed",
+    quota:"Yes — sports quota with scholarships advertised up to 100% tuition",
+    note:"Official page currently references 2025–26. Reconfirm every detail for 2026–27 before paying anything."
+  },
+  {
+    name:"Swarnim Gujarat Sports University",
+    status:"review",
+    bba:"BBA in Sports Management is listed",
+    cricket:"Sports-focused campus — confirm cricket-specific training on enquiry",
+    quota:"Not confirmed as a separate BBA sports-quota category",
+    note:"Best fit if the goal is sports administration itself, not a general BBA."
+  },
+  {
+    name:"GLS University, Ahmedabad",
+    status:"enquire",
+    bba:"Yes",
+    cricket:"Sports activities and student competitions",
+    quota:"Not confirmed",
+    note:"Ask directly about sports scholarship or athlete preference."
+  },
+  {
+    name:"Parul University, Vadodara",
+    status:"enquire",
+    bba:"Yes",
+    cricket:"Large campus sports ecosystem — confirm team, grounds, coaching",
+    quota:"Not confirmed for BBA",
+    note:"A large-campus option worth a direct call."
+  },
+  {
+    name:"Marwadi University, Rajkot",
+    status:"enquire",
+    bba:"Yes",
+    cricket:"Sports facilities and university-level competitions",
+    quota:"Not confirmed for BBA",
+    note:"Enquire directly with admissions."
+  },
+  {
+    name:"Ahmedabad University",
+    status:"enquire",
+    bba:"Business/management undergraduate programme (confirm if it's branded BBA)",
+    cricket:"Sports and student activities",
+    quota:"Not confirmed for BBA",
+    note:"Confirm the exact course name and ask about athlete support."
+  }
+];
+
+/* institutions counted toward the overview chart but not profiled individually */
+const additionalOnly = [
+  {name:"Nirma University", status:"enquire"},
+  {name:"PDEU, Gandhinagar", status:"enquire"},
+  {name:"Ganpat University", status:"enquire"},
+  {name:"Sarvajanik University", status:"enquire"},
+  {name:"CVM University", status:"enquire"}
+];
+
+const shortlist = [
+  {obj:"Maximum documented sports-quota route", pick:"Gujarat University via GCAS"},
+  {obj:"General BBA plus cricket", pick:"Gujarat University + an eligible affiliated college"},
+  {obj:"Established university with a broad sports culture", pick:"MSU Baroda (confirm the exact 2026–27 quota)"},
+  {obj:"BBA directly tied to sports administration", pick:"Swarnim Gujarat Sports University"},
+  {obj:"Scholarship and private-university flexibility", pick:"Dr. Subhash University (confirm 2026–27 terms)"},
+  {obj:"Large-campus sports environment", pick:"Parul University or Marwadi University"},
+];
+
+const profiles = [
+  {
+    id:"gu", label:"Gujarat University",
+    confirmed:[
+      "The 2026–27 sports-quota notice is live on the official GCAS portal, covering BA, BCom, BBA and BCA.",
+      "Admission rules provide 2% supernumerary seats for Sports, NSS, NCC or Cultural achievers, verified by a Gujarat University committee.",
+      "Official sports information lists cricket among outdoor facilities, alongside indoor and Olympic-standard infrastructure."
+    ],
+    colleges:["Shree Narayana College of Commerce", "Shri B. J. Patel Umiya BBA College", "Rudra College of Business Administration", "Other BBA colleges in the current year's GU/GCAS seat-intake document"],
+    caution:"Cricket eligibility isn't automatic. Under-16 and Under-19 applicants are expected to show participation in BCCI-recognised tournaments — check the certificate's issuing body before relying on it.",
+    ask:["Is a cricket trial compulsory for the sports-quota category?","Which certificate authorities are accepted this admission cycle?","What is the current BBA seat intake and fee for affiliated colleges?"]
+  },
+  {
+    id:"msu", label:"MSU Baroda",
+    confirmed:[
+      "BBA is offered through the Faculty of Commerce / BBA programme; an older brochure lists a 240-seat intake, with reservation following applicable Government of Gujarat rules.",
+      "MSU's own admission documents describe a sports-person benefit for candidates recognised by the Sports Authority of India at state, national or international level.",
+      "There's evidence of active BBA admission for the 2026–27 cycle, including a provisional merit-list notice."
+    ],
+    colleges:[],
+    caution:"No clear official 2026–27 BBA document states the exact number of cricket sports-quota seats. One MSU document ties the benefit to state-level-or-higher participation or a medal — district-level or academy-only certificates may not be enough. Treat the online BBA brochure as background only, not as this year's terms.",
+    ask:["How many sports-quota seats are available in BBA this year?","Are GCA or BCCI-recognised certificates accepted, and is state-level achievement compulsory?","Is a cricket trial or interview with the Director of Physical Education required?","Does the sports quota give a fee concession, admission preference, or both — and is it renewable every year?"]
+  },
+  {
+    id:"dsu", label:"Dr. Subhash University",
+    confirmed:[
+      "The official sports page advertises sports-quota admission for undergraduate and postgraduate courses, with tuition-fee waivers up to 100% depending on achievement.",
+      "Facilities listed: cricket ground with practice nets, football and kabaddi fields, volleyball and basketball courts, indoor badminton and table tennis, gym, coaching and physiotherapy support.",
+      "Selection includes a fitness trial or interview alongside submitted sports certificates."
+    ],
+    colleges:[],
+    caution:"The published page currently refers to Sports Quota Admission 2025–26. Treat it as a strong lead, not a confirmed offer — verify BBA eligibility, scholarship percentage and seat count for 2026–27 directly.",
+    ask:["Is BBA available under sports quota for 2026–27?","Is cricket accepted, and which certificate levels qualify?","Is the scholarship renewable every year, and is a cricket trial compulsory?"]
+  },
+  {
+    id:"sgsu", label:"Swarnim Gujarat Sports Univ.",
+    confirmed:[
+      "BBA in Sports Management is positioned for students aiming at sports administration, event management, marketing, sponsorship and sports organisations."
+    ],
+    colleges:[],
+    caution:"No official evidence was found of a separate sports-quota admission specifically for BBA Sports Management. A sports-focused campus doesn't automatically mean a sports-quota seat exists.",
+    ask:["Is BBA Sports Management confirmed for 2026–27?","Is admission through GCAS or a separate university portal?","Is there a cricket-specific quota, and are BCCI/GCA certificates accepted?"]
+  }
+];
+
+const documents = [
+  "Class 10 & Class 12 marksheets",
+  "Transfer / school-leaving certificate",
+  "Aadhaar card and photographs",
+  "Domicile certificate, if requested",
+  "Original cricket achievement certificates",
+  "Certificates showing tournament level and position",
+  "BCCI / GCA / state association / recognised university certificates",
+  "Player registration or participation proof",
+  "Letter from the organising authority confirming the tournament",
+  "Medical fitness certificate",
+  "Cricket player profile",
+  "Newspaper reports, ranking or selection letters, if relevant",
+  "Originals of every document, for verification"
+];
+
+const enquiryLinks = [
+  {name:"GLS University", domain:"glsuniversity.ac.in", ask:"BBA sports quota, cricket team, trials, scholarship"},
+  {name:"Parul University", domain:"paruluniversity.ac.in", ask:"BBA sports quota, cricket facilities, athlete scholarship"},
+  {name:"Marwadi University", domain:"marwadiuniversity.ac.in", ask:"Admission via sports achievement, cricket coaching"},
+  {name:"Ahmedabad University", domain:"ahduni.edu.in", ask:"Exact course name, cricket facilities, athlete support"},
+  {name:"Nirma University", domain:"nirmauni.ac.in", ask:"Whether the management UG course is BBA; sports-based admission"},
+  {name:"PDEU, Gandhinagar", domain:"pdpu.ac.in", ask:"BBA/management availability, sports scholarship"},
+  {name:"Ganpat University", domain:"ganpatuniversity.ac.in", ask:"BBA, cricket facilities, sports quota"},
+  {name:"Sarvajanik University", domain:"sarvajanikuniversity.ac.in", ask:"BBA and cricket-based admission support"},
+  {name:"CVM University", domain:"cvm.edu.in", ask:"BBA, sports quota, cricket facilities"},
+];
+
+const letterTemplate = `Subject: Enquiry for BBA Admission under Sports Quota – Cricket – 2026–27
+
+Respected Sir/Madam,
+
+I would like to enquire about admission to the BBA programme for the academic year 2026–27 under the Sports Quota. I am a cricket player and would like to know whether your university accepts cricket achievements for sports-quota admission.
+
+Please provide details regarding:
+– BBA course availability
+– Sports-quota seats and scholarship
+– Accepted cricket certificates and tournament levels
+– Whether BCCI / GCA or state-level certificates are required
+– Cricket trials and selection procedure
+– Application deadline and required documents
+– Fees, hostel and cricket facilities
+
+Kindly share the official admission notification and the correct application link.
+
+Thank you.
+
+[Your name]
+[Your phone number]
+[Your city]`;
+
+/* ---------------- shared status meta ---------------- */
+const statusMeta = {
+  confirmed:{label:"Confirmed", badgeClass:"confirmed", color:"var(--brass-light)", score:3},
+  review:{label:"Needs reconfirming", badgeClass:"review", color:"var(--burgundy)", score:2},
+  enquire:{label:"Enquire directly", badgeClass:"enquire", color:"#8a9179", score:1}
+};
+
+/* ---------------- render: hero donut ---------------- */
+const allForChart = institutions.concat(additionalOnly);
+const counts = {confirmed:0, review:0, enquire:0};
+allForChart.forEach(i=> counts[i.status]++);
+const total = allForChart.length;
+const donutColors = {confirmed:"#d8b653", review:"#8a2f3a", enquire:"#5a6350"};
+(function renderDonut(){
+  let acc = 0;
+  const stops = [];
+  ["confirmed","review","enquire"].forEach(key=>{
+    const pct = counts[key] / total * 100;
+    stops.push(`${donutColors[key]} ${acc}% ${acc+pct}%`);
+    acc += pct;
+  });
+  document.getElementById('heroDonut').style.background = `conic-gradient(${stops.join(',')})`;
+
+  const legend = document.getElementById('heroLegend');
+  const labels = {confirmed:"Confirmed", review:"Needs reconfirming", enquire:"Enquire directly"};
+  legend.innerHTML = ["confirmed","review","enquire"].map(key=>
+    `<div class="li"><span class="dot" style="background:${donutColors[key]}"></span>${labels[key]}<span class="count">${counts[key]}</span></div>`
+  ).join('');
+})();
+
+/* ---------------- render: bar chart ---------------- */
+const barChart = document.getElementById('barChart');
+let barHtml = `
+  <div class="bar-axis">
+    <div class="spacer"></div>
+    <div class="scale"><span>Enquire only</span><span>Needs reconfirming</span><span>Confirmed</span></div>
+  </div>`;
+institutions.slice().sort((a,b)=> statusMeta[b.status].score - statusMeta[a.status].score).forEach(inst=>{
+  const meta = statusMeta[inst.status];
+  const widthPct = (meta.score / 3) * 100;
+  barHtml += `
+    <div class="bar-row">
+      <div class="label">${inst.name.split('(')[0].split('&')[0].trim()}</div>
+      <div class="bar-track">
+        <div class="grid-line" style="left:33.3%"></div>
+        <div class="grid-line" style="left:66.6%"></div>
+        <div class="bar-fill" data-width="${widthPct}" style="background:${meta.color};"></div>
+      </div>
+    </div>`;
+});
+barChart.innerHTML = barHtml;
+
+/* ---------------- render: comparison table ---------------- */
+const comparisonRows = [
+  {rank:1, name:"Gujarat University & affiliated colleges", desc:"Confirmed BBA plus a university-wide cricket ecosystem.", quota:"Most clearly documented for 2026–27"},
+  {rank:2, name:"MSU Baroda", desc:"Confirmed BBA plus university-level sports and cricket opportunities.", quota:"Sports benefit documented — exact BBA quota needs confirmation"},
+  {rank:3, name:"Dr. Subhash University", desc:"BBA plus dedicated cricket facilities.", quota:"Quota and scholarship advertised — confirm for 2026–27"},
+  {rank:4, name:"Swarnim Gujarat Sports University", desc:"BBA Sports Management, sports-focused campus.", quota:"Separate cricket quota not confirmed"},
+  {rank:5, name:"GLS, Parul & Marwadi universities", desc:"BBA plus general sports activities.", quota:"Ask individually — quota not confirmed"},
+];
+const comparisonTable = document.getElementById('comparisonTable');
+let ctHtml = `<div class="ct-row head"><div class="pos">Rank</div><div class="name">Institution</div><div class="desc">What's confirmed</div><div class="quota">Quota certainty</div></div>`;
+comparisonRows.forEach(r=>{
+  ctHtml += `
+    <div class="ct-row">
+      <div class="pos">${String(r.rank).padStart(2,'0')}</div>
+      <div class="name">${r.name}</div>
+      <div class="desc">${r.desc}</div>
+      <div class="quota desc">${r.quota}</div>
+    </div>`;
+});
+comparisonTable.innerHTML = ctHtml;
+
+/* ---------------- render: shortlist ---------------- */
+const shortlistGrid = document.getElementById('shortlistGrid');
+shortlist.forEach(s=>{
+  const el = document.createElement('div');
+  el.className='short-card';
+  el.innerHTML = `<div class="obj">${s.obj}</div><div class="pick">${s.pick}</div>`;
+  shortlistGrid.appendChild(el);
+});
+
+/* ---------------- render: filter + directory ---------------- */
+const filterBar = document.getElementById('filterBar');
+const filters = [{key:'all',label:'All institutions'},{key:'confirmed',label:'Confirmed'},{key:'review',label:'Needs reconfirming'},{key:'enquire',label:'Enquire directly'}];
+let activeFilter='all';
+filters.forEach(f=>{
+  const b=document.createElement('button');
+  b.className='chip'+(f.key==='all'?' active':'');
+  b.textContent=f.label;
+  b.addEventListener('click',()=>{
+    activeFilter=f.key;
+    document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+    b.classList.add('active');
+    renderDirectory();
+  });
+  filterBar.appendChild(b);
+});
+
+const directoryGrid = document.getElementById('directoryGrid');
+function renderDirectory(){
+  directoryGrid.innerHTML='';
+  const list = institutions.filter(i=> activeFilter==='all' || i.status===activeFilter);
+  list.forEach(i=>{
+    const meta = statusMeta[i.status];
+    const card = document.createElement('div');
+    card.className='dcard reveal';
+    card.innerHTML = `
+      <div class="dcard-head">
+        <h3>${i.name}</h3>
+        <span class="badge ${meta.badgeClass}">${meta.label}</span>
+      </div>
+      <div class="dcard-body">
+        <div class="dc-row"><div class="k">BBA</div><div class="v">${i.bba}</div></div>
+        <div class="dc-row"><div class="k">Cricket</div><div class="v">${i.cricket}</div></div>
+        <div class="dc-row"><div class="k">Sports quota</div><div class="v">${i.quota}</div></div>
+        <div class="dc-note">${i.note}</div>
+      </div>`;
+    directoryGrid.appendChild(card);
+  });
+  observeReveals();
+}
+renderDirectory();
+
+/* ---------------- render: profile tabs ---------------- */
+const tabButtons = document.getElementById('tabButtons');
+const tabPanels = document.getElementById('tabPanels');
+profiles.forEach((d,idx)=>{
+  const btn=document.createElement('button');
+  btn.className='tab-btn'+(idx===0?' active':'');
+  btn.textContent=d.label;
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-'+d.id).classList.add('active');
+  });
+  tabButtons.appendChild(btn);
+
+  const panel=document.createElement('div');
+  panel.className='tab-panel'+(idx===0?' active':'');
+  panel.id='panel-'+d.id;
+  let collegesHtml='';
+  if(d.colleges.length){
+    collegesHtml = `<h4>BBA colleges named in official material</h4><ul>${d.colleges.map(c=>`<li>${c}</li>`).join('')}</ul>`;
+  }
+  panel.innerHTML = `
+    <h4>What's confirmed</h4>
+    <ul>${d.confirmed.map(c=>`<li>${c}</li>`).join('')}</ul>
+    ${collegesHtml}
+    <div class="caution-box">${d.caution}</div>
+    <div class="ask-box">
+      <span class="k">Ask this at enquiry</span>
+      <ul>${d.ask.map(a=>`<li>${a}</li>`).join('')}</ul>
+    </div>
+  `;
+  tabPanels.appendChild(panel);
+});
+
+/* ---------------- render: documents checklist ---------------- */
+const checklistItems = document.getElementById('checklistItems');
+documents.forEach(item=>{
+  const el=document.createElement('div');
+  el.className='check-item';
+  el.innerHTML = `<div class="box"></div><span class="txt">${item}</span>`;
+  el.addEventListener('click',()=> el.classList.toggle('checked'));
+  checklistItems.appendChild(el);
+});
+
+/* ---------------- render: links ---------------- */
+const linkGrid = document.getElementById('linkGrid');
+enquiryLinks.forEach(l=>{
+  const a=document.createElement('a');
+  a.className='link-card';
+  a.href='https://'+l.domain;
+  a.target='_blank';
+  a.rel='noopener noreferrer';
+  a.innerHTML = `${l.name}<small>${l.domain} — ask: ${l.ask}</small>`;
+  linkGrid.appendChild(a);
+});
+
+/* ---------------- letter ---------------- */
+const letterBody = document.getElementById('letterBody');
+letterBody.value = letterTemplate;
+document.getElementById('copyBtn').addEventListener('click', ()=>{
+  navigator.clipboard.writeText(letterBody.value).then(()=>{
+    const btn=document.getElementById('copyBtn');
+    const old=btn.textContent;
+    btn.textContent='Copied';
+    setTimeout(()=>btn.textContent=old, 1600);
+  });
+});
+
+/* ---------------- scroll reveals + bar animation ---------------- */
+function observeReveals(){
+  const els = document.querySelectorAll('.reveal:not(.in)');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:0.12});
+  els.forEach(el=>io.observe(el));
+}
+observeReveals();
+
+const barIO = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.bar-fill').forEach(f=>{
+        f.style.width = f.dataset.width + '%';
+      });
+      barIO.unobserve(e.target);
+    }
+  });
+},{threshold:0.2});
+barIO.observe(document.getElementById('barChart'));
+</script>
+</body>
+</html>
